@@ -1,0 +1,13 @@
+Company: FinTech Platform Engineering
+Role: Software Development Engineer - Java Backend (2028 Batch / Intern / Entry Level)
+
+Required Qualifications:
+- Pursuing B.Tech / B.E. in Information Technology or Computer Science (CGPA >= 8.0, graduating 2028)
+- Strong proficiency in Core Java, Object-Oriented Programming (OOP), and Data Structures & Algorithms (DSA)
+- Experience building RESTful APIs with Spring Boot and relational databases (PostgreSQL or MySQL)
+- Hands-on familiarity with Redis caching, Docker containerization, and unit testing with JUnit
+- Solid understanding of DBMS, Operating Systems, and Computer Networks
+
+Preferred Qualifications:
+- Exposure to AWS cloud services and CI/CD pipelines (GitHub Actions)
+- Familiarity with Apache Kafka, Microservices architecture, and System Design

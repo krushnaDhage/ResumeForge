@@ -1,0 +1,143 @@
+﻿{
+    "validatedAt":  "2026-12-04T14:34:13.166244700Z",
+    "overallStatus":  "PASS",
+    "passedCount":  13,
+    "warningCount":  0,
+    "failedCount":  0,
+    "pageCount":  1,
+    "pageWidthPt":  595.28,
+    "pageHeightPt":  841.89,
+    "extractedCharCount":  1734,
+    "extractedLinks":  [
+
+                       ],
+    "fontNames":  [
+                      "AAAGPG+Arial-BoldMT",
+                      "AAAECH+ArialMT",
+                      "AAATND+Arial-ItalicMT"
+                  ],
+    "metadataKeysFound":  [
+                              "Title=Resume - FinTech Platform Engineering"
+                          ],
+    "checks":  [
+                   {
+                       "id":  "PAGE_COUNT_DIMENSIONS",
+                       "name":  "Page Count \u0026 A4 Dimensions",
+                       "status":  "PASS",
+                       "summary":  "Single-page A4 confirmed (1 page, 595.3 x 841.9 pt).",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "TEXT_EXTRACTABILITY",
+                       "name":  "Text Extractability",
+                       "status":  "PASS",
+                       "summary":  "Extractable text layer verified (1734 characters).",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "READING_ORDER",
+                       "name":  "Reading Order",
+                       "status":  "PASS",
+                       "summary":  "Top-to-bottom linear reading order verified across 35 text runs.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "EMBEDDED_FONTS",
+                       "name":  "Embedded Fonts",
+                       "status":  "PASS",
+                       "summary":  "All 3 font(s) are embedded in the PDF.",
+                       "details":  [
+                                       "AAAGPG+Arial-BoldMT",
+                                       "AAAECH+ArialMT",
+                                       "AAATND+Arial-ItalicMT"
+                                   ]
+                   },
+                   {
+                       "id":  "UNICODE_MAPPING",
+                       "name":  "Unicode Character Mapping",
+                       "status":  "PASS",
+                       "summary":  "All fonts carry valid Unicode mapping (ToUnicode CMap / Standard encoding) with 0 unmapped glyphs.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "GARBLED_CHARACTERS",
+                       "name":  "Missing or Garbled Characters",
+                       "status":  "PASS",
+                       "summary":  "Zero replacement characters, private-use glyphs, or CID artifacts detected.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "HYPERLINK_ANNOTATIONS",
+                       "name":  "Hyperlink Annotations",
+                       "status":  "PASS",
+                       "summary":  "No broken hyperlink annotations found.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "INVISIBLE_TEXT",
+                       "name":  "Invisible Text Check",
+                       "status":  "PASS",
+                       "summary":  "Zero invisible rendering mode (Tr=3) or micro-font (\u003c1.5pt) text detected.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "WHITE_ON_WHITE_TEXT",
+                       "name":  "White-on-White Text Check",
+                       "status":  "PASS",
+                       "summary":  "No white or near-white text fragments detected.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "KEYWORD_STUFFING",
+                       "name":  "Suspicious Keyword Stuffing",
+                       "status":  "PASS",
+                       "summary":  "Term frequency distribution is natural (no abnormally repeated keywords).",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "DUPLICATE_TEXT_LAYERS",
+                       "name":  "Duplicate Text Layers",
+                       "status":  "PASS",
+                       "summary":  "No overlapping duplicate text layers detected.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "ENCRYPTION_RESTRICTIONS",
+                       "name":  "PDF Encryption \u0026 Permissions",
+                       "status":  "PASS",
+                       "summary":  "PDF is unencrypted with unrestricted text extraction and printing.",
+                       "details":  [
+
+                                   ]
+                   },
+                   {
+                       "id":  "UNNECESSARY_METADATA",
+                       "name":  "Metadata Hygiene",
+                       "status":  "PASS",
+                       "summary":  "No unnecessary creator/producer/XMP metadata detected.",
+                       "details":  [
+                                       "Title=Resume - FinTech Platform Engineering"
+                                   ]
+                   }
+               ]
+}

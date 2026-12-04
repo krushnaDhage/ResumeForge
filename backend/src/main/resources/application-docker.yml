@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://postgres:5432/resumeforge}
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:resumeforge}
+    password: ${DB_PASSWORD:resumeforge}
+  data:
+    redis:
+      host: ${REDIS_HOST:redis}
+      port: ${REDIS_PORT:6379}
+      timeout: 2000ms
+
+resumeforge:
+  redis:
+    enabled: ${REDIS_ENABLED:true}

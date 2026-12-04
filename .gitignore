@@ -1,0 +1,51 @@
+
+# Secrets & Local Overrides
+.env
+.env.*
+*.env
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.jks
+*.p12
+
+# Java / Maven
+target/
+*.log
+*.class
+
+# Local DB / Uploads
+data/
+uploads/
+*.mv.db
+*.trace.db
+*.sqlite
+*.sqlite3
+*.db
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
